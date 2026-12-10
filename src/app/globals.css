@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-terminal-bg: #070b07;
+  --color-terminal-panel: #0c120c;
+  --color-terminal-border: #1d2b1d;
+  --color-dev: #4ade80;
+  --color-dev-dim: #22c55e;
+  --color-fin: #fbbf24;
+  --color-fin-dim: #d97706;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas,
+    "Liberation Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #070b07;
+  color: #d1d5db;
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas,
+    "Liberation Mono", monospace;
+}
+
+/* Efeito de grade sutil de terminal */
+.terminal-grid {
+  background-image:
+    linear-gradient(rgba(74, 222, 128, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(74, 222, 128, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.caret::after {
+  content: "▋";
+  animation: blink 1s step-end infinite;
+  color: #4ade80;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+::selection {
+  background: #22c55e;
+  color: #070b07;
+}
+
+/* Scrollbar discreta */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #0c120c; }
+::-webkit-scrollbar-thumb { background: #1d2b1d; border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: #22c55e; }
