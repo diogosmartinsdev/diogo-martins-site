@@ -118,10 +118,6 @@ export default async function Home() {
                 </span>
               ))}
             </div>
-            <p className="mt-4 text-xs text-gray-500">
-              ▸ Formação multidisciplinar — Sistemas de Informação
-              concluído em 04/12/2026.
-            </p>
           </div>
         </section>
 
